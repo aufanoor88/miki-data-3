@@ -1,0 +1,39 @@
+{
+  "title": "Yodelberg",
+  "description": "M1:E3 — Longsoran salju mengancam duet yodel Mickey dan Minnie.",
+  "tags": [
+    "Musim 1",
+    "M1:E3"
+  ],
+  "sourceFile": "Yodelberg.mp4",
+  "segmentTime": 6,
+  "subtitles": [
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "internal#s:0 (mov_text)",
+      "cues": 37,
+      "default": true
+    }
+  ],
+  "posterSource": "disneyplus:M1E3:c980be84-726c-442a-9d1e-5a10e97bfd5f",
+  "createdAt": "2026-01-01T11:58:00Z",
+  "audioTracks": [
+    {
+      "id": "audio_id",
+      "lang": "id",
+      "label": "Indonesia",
+      "default": true,
+      "uri": "audio_id/index.m3u8"
+    },
+    {
+      "id": "audio_en",
+      "lang": "en",
+      "label": "English",
+      "default": false,
+      "uri": "audio_en/index.m3u8"
+    }
+  ]
+}
